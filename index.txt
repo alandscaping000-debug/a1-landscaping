@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A1 Landscaping Deck and Fencing LTD | Edmonton & Area</title>
+
+<meta name="description" content="Fence, deck, landscaping, sod, lawn care, snow removal in Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove. Free quotes.">
+<meta name="keywords" content="landscaping Edmonton, fence builder Edmonton, deck builder Alberta, snow removal, sod installation">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f4f7f5;color:#333;}
+
+/* HEADER */
+header{
+background:white;
+padding:10px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #ddd;
+flex-wrap:wrap;
+}
+.logo img{height:55px;}
+nav a{margin:10px;color:black;text-decoration:none;font-weight:bold;}
+
+/* HERO */
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;
+height:85vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+.hero img{width:200px;margin-bottom:15px;}
+.hero h1{font-size:40px;margin-bottom:10px;}
+.hero p{max-width:700px;margin-bottom:20px;}
+
+.btn{
+background:#2e7d32;
+color:white;
+padding:12px 18px;
+margin:5px;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* SECTIONS */
+.section{max-width:1100px;margin:auto;padding:60px 20px;}
+.section h2{text-align:center;margin-bottom:30px;color:#2e7d32;}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,0.08);}
+
+/* CONTACT */
+.contact{background:#1b5e20;color:white;text-align:center;}
+
+/* CHAT */
+.chat{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 15px;
+border-radius:50px;
+text-decoration:none;
+}
+
+/* FOOTER */
+footer{background:#111;color:white;text-align:center;padding:20px;}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">
+<img src="logo.jpg">
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#areas">Areas</a>
+<a href="#gallery">Work</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+<img src="logo.jpg">
+<h1>Landscaping • Fences • Decks</h1>
+<p>Serving Edmonton, St. Albert, Sherwood Park, Leduc & Spruce Grove</p>
+
+<a href="tel:7808855047" class="btn">Call Now</a>
+<a href="#contact" class="btn">Free Quote</a>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+<h2>About Us</h2>
+<p style="text-align:center;max-width:800px;margin:auto;">
+A1 Landscaping Deck and Fencing LTD provides professional fencing, deck building, grading, sod installation,
+lawn care, snow removal, patios, and rock design across Edmonton and surrounding areas.
+</p>
+</div>
+
+<!-- SERVICES -->
+<div class="section" id="services">
+<h2>Our Services</h2>
+
+<div class="grid">
+<div class="card">Deck Building</div>
+<div class="card">Fence Installation</div>
+<div class="card">Final Grade Inspection</div>
+<div class="card">Sod & Seeding</div>
+<div class="card">Lawn Care</div>
+<div class="card">Spring Cleanup</div>
+<div class="card">Snow Removal</div>
+<div class="card">Rock Design</div>
+<div class="card">Patios</div>
+</div>
+</div>
+
+<!-- AREAS -->
+<div class="section" id="areas">
+<h2>Service Areas</h2>
+
+<div class="grid">
+<div class="card">Edmonton</div>
+<div class="card">St. Albert</div>
+<div class="card">Sherwood Park</div>
+<div class="card">Leduc</div>
+<div class="card">Spruce Grove</div>
+</div>
+</div>
+
+<!-- GALLERY -->
+<div class="section" id="gallery">
+<h2>Our Work</h2>
+
+<div class="grid">
+<img src="https://images.unsplash.com/photo-1597072689227-8882273e8f6a" style="width:100%;border-radius:10px;">
+<img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6" style="width:100%;border-radius:10px;">
+<img src="https://images.unsplash.com/photo-1595514535215-5c4f5c3f1c5a" style="width:100%;border-radius:10px;">
+</div>
+</div>
+
+<!-- REVIEWS -->
+<div class="section" id="reviews">
+<h2>Customer Reviews</h2>
+
+<div class="grid">
+<div class="card">“Great work and fast service.”</div>
+<div class="card">“Very professional fence job.”</div>
+<div class="card">“Highly recommend for decks.”</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="section contact" id="contact">
+<h2>Contact Us</h2>
+
+<p><strong>📞 780-885-5047</strong></p>
+<p><strong>✉️ alandscaping000@gmail.com</strong></p>
+
+<a href="tel:7808855047" class="btn">Call Now</a>
+<a href="mailto:alandscaping000@gmail.com" class="btn">Email</a>
+
+<br><br>
+
+<iframe
+width="90%"
+height="250"
+style="border:0;border-radius:10px;"
+src="https://www.google.com/maps?q=Edmonton,Alberta&output=embed">
+</iframe>
+
+</div>
+
+<!-- WHATSAPP -->
+<a class="chat" href="https://wa.me/17808855047">Chat</a>
+
+<!-- FOOTER -->
+<footer>
+© 2026 A1 Landscaping Deck and Fencing LTD
+</footer>
+
+</body>
+</html>
